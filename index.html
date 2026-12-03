@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>지원기술과 | 대국민 정보전달 포털</title>
+  <meta name="description" content="지원기술과의 주요업무, 핵심 서비스, 추진성과 및 대국민 기술지원 안내를 제공하는 공식 정보전달 포털입니다." />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">본문 바로가기</a>
+
+  <!-- 상단 공식 안내 바 -->
+  <div class="gov-banner" role="region" aria-label="공식 누리집 안내">
+    <div class="container gov-banner-inner">
+      <span class="gov-badge">대국민 정보포털</span>
+      <span>이 누리집은 <strong>지원기술과</strong>의 주요업무와 국민 지원 서비스를 안내하는 공식 포털입니다.</span>
+    </div>
+  </div>
+
+  <!-- 헤더 및 내비게이션 -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="지원기술과 포털 홈">
+        <span class="brand-mark" aria-hidden="true">ST</span>
+        <span class="brand-text">
+          <strong>지원기술과</strong>
+          <small>Support Technology Division</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="주요 메뉴">
+        <a href="#duties">주요업무</a>
+        <a href="#process">이용절차</a>
+        <a href="#performance">추진성과</a>
+        <a href="#notices">알림·자료실</a>
+        <a href="#faq">자주 묻는 질문</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#contact" class="btn btn-primary btn-sm">문의·기술지원 신청</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="메뉴 열기" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- 모바일 내비게이션 -->
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <a href="#duties">주요업무</a>
+      <a href="#process">이용절차</a>
+      <a href="#performance">추진성과</a>
+      <a href="#notices">알림·자료실</a>
+      <a href="#faq">자주 묻는 질문</a>
+      <a href="#contact" class="mobile-cta">문의·기술지원 신청</a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- 히어로 섹션 -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">국민과 함께하는 신뢰 기반 기술 행정</span>
+          <h1>안정적인 공공 기술 인프라로<br />국민의 일상을 지원합니다</h1>
+          <p class="hero-desc">
+            지원기술과는 대국민 정보시스템의 안정적 운영, 현장 맞춤형 기술지원,
+            공공 기술 표준화 및 신기술 도입을 통해 더 빠르고 안전한 공공서비스를 만들어갑니다.
+          </p>
+
+          <form class="hero-search" id="portalSearchForm" role="search" aria-label="포털 내 업무 및 자료 검색">
+            <label for="portalSearchInput" class="sr-only">검색어 입력</label>
+            <input
+              type="search"
+              id="portalSearchInput"
+              placeholder="궁금한 업무, 기술지원, 자료를 검색해 보세요 (예: 보안점검, 클라우드, 장애)"
+            />
+            <button type="submit" class="btn btn-primary">검색</button>
+          </form>
+
+          <div class="quick-tags" aria-label="추천 검색어">
+            <span>자주 찾는 키워드:</span>
+            <button type="button" class="tag-btn" data-keyword="시스템">시스템 운영</button>
+            <button type="button" class="tag-btn" data-keyword="기술지원">현장 기술지원</button>
+            <button type="button" class="tag-btn" data-keyword="표준">기술 표준</button>
+            <button type="button" class="tag-btn" data-keyword="AI">신기술·AI</button>
+          </div>
+        </div>
+
+        <div class="hero-cards" aria-label="바로가기 서비스">
+          <a href="#duties" class="quick-card">
+            <span class="qc-icon" aria-hidden="true">01</span>
+            <div>
+              <h2>주요업무 안내</h2>
+              <p>정보시스템 운영부터 신기술 실증까지 4대 핵심 업무</p>
+            </div>
+          </a>
+          <a href="#process" class="quick-card">
+            <span class="qc-icon" aria-hidden="true">02</span>
+            <div>
+              <h2>기술지원 신청 절차</h2>
+              <p>사전 확인부터 완료까지 5단계 표준 처리 안내</p>
+            </div>
+          </a>
+          <a href="#notices" class="quick-card">
+            <span class="qc-icon" aria-hidden="true">03</span>
+            <div>
+              <h2>공지사항 · 자료실</h2>
+              <p>기술 가이드라인, 보안 권고 및 최신 보도자료</p>
+            </div>
+          </a>
+          <a href="#contact" class="quick-card highlight">
+            <span class="qc-icon" aria-hidden="true">04</span>
+            <div>
+              <h2>국민 소통 · 문의하기</h2>
+              <p>기술 상담, 장애 신고 및 제도 개선 의견 접수</p>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <!-- 파랑색 파도 애니메이션 -->
+      <div class="hero-waves" aria-hidden="true">
+        <svg class="waves" xmlns="http://www.w3.org/2000/svg" viewBox="0 24 150 28" preserveAspectRatio="none" shape-rendering="auto">
+          <defs>
+            <path id="gentle-wave" d="M-160 44c30 0 58-18 88-18s 58 18 88 18 58-18 88-18 58 18 88 18 v44h-352z" />
+          </defs>
+          <g class="parallax">
+            <use href="#gentle-wave" x="48" y="0" fill="rgba(59, 130, 246, 0.35)" />
+            <use href="#gentle-wave" x="48" y="3" fill="rgba(37, 99, 235, 0.45)" />
+            <use href="#gentle-wave" x="48" y="5" fill="rgba(96, 165, 250, 0.35)" />
+            <use href="#gentle-wave" x="48" y="7" fill="#ffffff" />
+          </g>
+        </svg>
+      </div>
+    </section>
+
+    <!-- 주요업무 섹션 -->
+    <section class="section" id="duties">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">CORE DUTIES</span>
+            <h2>지원기술과 4대 주요업무</h2>
+            <p>국민이 체감할 수 있는 안정적이고 혁신적인 공공 기술 환경을 구축합니다.</p>
+          </div>
+        </div>
+
+        <div class="duty-tabs" role="tablist" aria-label="주요업무 분류">
+          <button class="duty-tab active" role="tab" aria-selected="true" data-duty="all">전체 보기</button>
+          <button class="duty-tab" role="tab" aria-selected="false" data-duty="infra">정보시스템 운영</button>
+          <button class="duty-tab" role="tab" aria-selected="false" data-duty="field">현장 기술지원</button>
+          <button class="duty-tab" role="tab" aria-selected="false" data-duty="standard">표준·품질관리</button>
+          <button class="duty-tab" role="tab" aria-selected="false" data-duty="innovation">신기술·R&D</button>
+        </div>
+
+        <div class="duties-grid" id="dutiesGrid">
+          <article class="duty-card" data-category="infra">
+            <div class="duty-top">
+              <span class="duty-badge">핵심업무 01</span>
+              <h3>정보시스템 운영 및 고도화</h3>
+            </div>
+            <p>대국민 행정·민원 시스템이 365일 중단 없이 가동되도록 인프라를 상시 관제하고 성능을 개선합니다.</p>
+            <ul class="duty-list">
+              <li>클라우드 기반 유연한 서버 자원 관리 및 무중단 배포</li>
+              <li>취약점 상시 점검 및 개인정보·정보보안 체계 강화</li>
+              <li>트래픽 급증 대비 부하 분산 및 재해복구(DR) 훈련</li>
+            </ul>
+          </article>
+
+          <article class="duty-card" data-category="field">
+            <div class="duty-top">
+              <span class="duty-badge">핵심업무 02</span>
+              <h3>현장 기술지원 및 컨설팅</h3>
+            </div>
+            <p>소속·유관기관 및 현장의 기술적 애로사항을 신속히 해결하고 실무 역량 강화를 지원합니다.</p>
+            <ul class="duty-list">
+              <li>신규 시스템 도입 및 연계 시 기술 자문 제공</li>
+              <li>긴급 장애 발생 시 원인 분석 및 복구 지원</li>
+              <li>담당자 대상 실무 기술 교육 및 매뉴얼 보급</li>
+            </ul>
+          </article>
+
+          <article class="duty-card" data-category="standard">
+            <div class="duty-top">
+              <span class="duty-badge">핵심업무 03</span>
+              <h3>기술 표준화 및 품질관리</h3>
+            </div>
+            <p>누구나 차별 없이 이용할 수 있는 웹 접근성과 데이터 호환성을 확보하기 위해 표준을 관리합니다.</p>
+            <ul class="duty-list">
+              <li>공공 데이터 형식 및 API 연계 표준 가이드 수립</li>
+              <li>웹 접근성·모바일 호환성 정기 품질 진단</li>
+              <li>소프트웨어 개발 보안 및 감리 기준 준수 점검</li>
+            </ul>
+          </article>
+
+          <article class="duty-card" data-category="innovation">
+            <div class="duty-top">
+              <span class="duty-badge">핵심업무 04</span>
+              <h3>신기술 도입 및 R&amp;D 연계</h3>
+            </div>
+            <p>인공지능(AI), 빅데이터, 자동화 기술을 행정 현장에 접목해 국민 편익을 높이는 실증 사업을 추진합니다.</p>
+            <ul class="duty-list">
+              <li>생성형 AI 기반 민원 안내·업무 자동화 시범 적용</li>
+              <li>공공 데이터 분석을 통한 선제적 정책 지원</li>
+              <li>민간 혁신 기술의 공공 분야 테스트베드 운영</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+
+      <!-- 파랑색 파도 애니메이션 -->
+      <div class="hero-waves" aria-hidden="true">
+        <svg class="waves" xmlns="http://www.w3.org/2000/svg" viewBox="0 24 150 28" preserveAspectRatio="none" shape-rendering="auto">
+          <defs>
+            <path id="gentle-wave" d="M-160 44c30 0 58-18 88-18s 58 18 88 18 58-18 88-18 58 18 88 18 v44h-352z" />
+          </defs>
+          <g class="parallax">
+            <use href="#gentle-wave" x="48" y="0" fill="rgba(59, 130, 246, 0.35)" />
+            <use href="#gentle-wave" x="48" y="3" fill="rgba(37, 99, 235, 0.45)" />
+            <use href="#gentle-wave" x="48" y="5" fill="rgba(96, 165, 250, 0.35)" />
+            <use href="#gentle-wave" x="48" y="7" fill="#ffffff" />
+          </g>
+        </svg>
+      </div>
+    </section>
+
+    <!-- 추진성과 섹션 -->
+    <section class="section section-alt" id="performance">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">KEY IMPACT</span>
+            <h2>숫자로 보는 지원기술과 추진성과</h2>
+            <p>투명하고 객관적인 지표로 서비스 품질을 점검하고 개선합니다.</p>
+          </div>
+        </div>
+
+        <div class="stats-grid">
+          <div class="stat-card">
+            <span class="stat-label">대국민 시스템 가동률</span>
+            <strong class="stat-value">99.98%</strong>
+            <p>24시간 상시 관제 및 이중화 체계 운영</p>
+          </div>
+          <div class="stat-card">
+            <span class="stat-label">연간 기술지원 처리</span>
+            <strong class="stat-value">1,420건+</strong>
+            <p>유관기관·현장 맞춤형 기술 자문 및 해결</p>
+          </div>
+          <div class="stat-card">
+            <span class="stat-label">평균 장애 초동 대응</span>
+            <strong class="stat-value">15분 이내</strong>
+            <p>전담 대응반 가동을 통한 신속한 원인 파악</p>
+          </div>
+          <div class="stat-card">
+            <span class="stat-label">웹 접근성 준수율</span>
+            <strong class="stat-value">98.5%</strong>
+            <p>고령자·장애인 등 정보취약계층 이용 편의 보장</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 파랑색 파도 애니메이션 -->
+      <div class="hero-waves" aria-hidden="true">
+        <svg class="waves" xmlns="http://www.w3.org/2000/svg" viewBox="0 24 150 28" preserveAspectRatio="none" shape-rendering="auto">
+          <defs>
+            <path id="gentle-wave" d="M-160 44c30 0 58-18 88-18s 58 18 88 18 58-18 88-18 58 18 88 18 v44h-352z" />
+          </defs>
+          <g class="parallax">
+            <use href="#gentle-wave" x="48" y="0" fill="rgba(59, 130, 246, 0.35)" />
+            <use href="#gentle-wave" x="48" y="3" fill="rgba(37, 99, 235, 0.45)" />
+            <use href="#gentle-wave" x="48" y="5" fill="rgba(96, 165, 250, 0.35)" />
+            <use href="#gentle-wave" x="48" y="7" fill="#ffffff" />
+          </g>
+        </svg>
+      </div>
+    </section>
+
+    <!-- 이용절차 섹션 -->
+    <section class="section" id="process">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">HOW TO USE</span>
+            <h2>기술지원 및 문의 처리 절차</h2>
+            <p>국민과 기관이 쉽고 빠르게 지원을 받을 수 있도록 표준 절차를 운영합니다.</p>
+          </div>
+        </div>
+
+        <ol class="process-steps">
+          <li class="step-item">
+            <span class="step-num">STEP 1</span>
+            <h3>사전 확인 및 상담</h3>
+            <p>자주 묻는 질문과 기술 가이드를 통해 기본 해결 방법을 확인합니다.</p>
+          </li>
+          <li class="step-item">
+            <span class="step-num">STEP 2</span>
+            <h3>온라인 신청 접수</h3>
+            <p>포털 하단 문의 양식 또는 공식 창구를 통해 지원 내용을 접수합니다.</p>
+          </li>
+          <li class="step-item">
+            <span class="step-num">STEP 3</span>
+            <h3>담당자 배정·검토</h3>
+            <p>업무 분야별 전문 담당자가 배정되어 현황과 지원 범위를 검토합니다.</p>
+          </li>
+          <li class="step-item">
+            <span class="step-num">STEP 4</span>
+            <h3>기술지원 수행</h3>
+            <p>원격 점검, 현장 방문 또는 서면 자문을 통해 문제를 해결합니다.</p>
+          </li>
+          <li class="step-item">
+            <span class="step-num">STEP 5</span>
+            <h3>결과 안내 및 피드백</h3>
+            <p>처리 결과를 안내하고 만족도 조사를 통해 서비스를 지속 개선합니다.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 알림·자료실 섹션 -->
+    <section class="section section-alt" id="notices">
+      <div class="container">
+        <div class="section-head section-head-row">
+          <div>
+            <span class="section-kicker">NOTICES &amp; RESOURCES</span>
+            <h2>알림·자료실</h2>
+            <p>지원기술과의 최신 공지사항과 기술 가이드 문서를 확인하세요.</p>
+          </div>
+          <div class="filter-pills" role="group" aria-label="자료 분류 필터">
+            <button type="button" class="pill active" data-notice="all">전체</button>
+            <button type="button" class="pill" data-notice="공지">공지사항</button>
+            <button type="button" class="pill" data-notice="가이드">기술가이드</button>
+            <button type="button" class="pill" data-notice="보도">보도자료</button>
+          </div>
+        </div>
+
+        <div class="notice-list" id="noticeList" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- 자주 묻는 질문 섹션 -->
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">FAQ</span>
+            <h2>자주 묻는 질문</h2>
+            <p>국민과 유관기관에서 자주 문의하시는 내용을 모았습니다.</p>
+          </div>
+        </div>
+
+        <div class="faq-list" id="faqList"></div>
+      </div>
+    </section>
+
+    <!-- 국민 소통·문의 섹션 -->
+    <section class="section section-alt" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <span class="section-kicker">CONTACT US</span>
+          <h2>국민 소통 및 기술지원 문의</h2>
+          <p>
+            지원기술과의 업무와 관련해 궁금한 점이나 기술지원 요청, 제도 개선 의견이 있으시면
+            아래 양식을 통해 남겨주세요. 담당자가 확인 후 신속히 안내해 드립니다.
+          </p>
+
+          <dl class="info-box">
+            <div>
+              <dt>대표전화</dt>
+              <dd>044-000-1234 (평일 09:00 ~ 18:00)</dd>
+            </div>
+            <div>
+              <dt>이메일</dt>
+              <dd>support-tech@example.go.kr</dd>
+            </div>
+            <div>
+              <dt>소재지</dt>
+              <dd>세종특별자치시 정부청사로 000, 지원기술과</dd>
+            </div>
+          </dl>
+        </div>
+
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="senderName">성함 / 기관명 <span class="req">*</span></label>
+              <input type="text" id="senderName" name="senderName" required placeholder="예: 홍길동" />
+            </div>
+            <div class="form-group">
+              <label for="senderEmail">연락처 또는 이메일 <span class="req">*</span></label>
+              <input type="text" id="senderEmail" name="senderEmail" required placeholder="예: user@example.kr" />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="inquiryType">문의 유형 <span class="req">*</span></label>
+            <select id="inquiryType" name="inquiryType" required>
+              <option value="">선택해 주세요</option>
+              <option value="시스템 이용 문의">대국민 시스템 이용 문의</option>
+              <option value="현장 기술지원 요청">현장 기술지원·자문 요청</option>
+              <option value="표준·자료 요청">기술 표준 및 자료 요청</option>
+              <option value="정책 제안">신기술·제도 개선 제안</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="inquiryMessage">문의 내용 <span class="req">*</span></label>
+            <textarea id="inquiryMessage" name="inquiryMessage" rows="4" required placeholder="문의하실 내용을 구체적으로 작성해 주세요."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block">문의 접수하기</button>
+          <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- 푸터 -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>지원기술과 대국민 정보포털</strong>
+        <p>국민의 편리하고 안전한 디지털 행정 서비스를 위해 최선을 다하겠습니다.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#duties">주요업무</a>
+        <a href="#process">이용절차</a>
+        <a href="#notices">알림·자료실</a>
+        <a href="#faq">FAQ</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 지원기술과 (Support Technology Division). All rights reserved.</span>
+      <span>개인정보처리방침 · 웹접근성 정책 · 저작권 정책</span>
+    </div>
+  </footer>
+
+  <!-- 공지 상세 모달 -->
+  <div class="modal-backdrop" id="noticeModal" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-head">
+        <span class="modal-tag" id="modalTag">공지사항</span>
+        <button type="button" class="modal-close" id="modalClose" aria-label="닫기">×</button>
+      </div>
+      <h3 id="modalTitle">제목</h3>
+      <p class="modal-date" id="modalDate">2026-12-01</p>
+      <div class="modal-body" id="modalBody"></div>
+      <div class="modal-foot">
+        <button type="button" class="btn btn-primary btn-sm" id="modalConfirm">확인</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
